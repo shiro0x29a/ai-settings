@@ -1,7 +1,6 @@
 feature driven design / feature based architecture / self contained feature
 
-
-
+```
 ├── features/                          # 🔥 Основная директория фич
 │   ├── auth/                          # Фича: аутентификация
 │   │   ├── components/
@@ -143,3 +142,4 @@ feature driven design / feature based architecture / self contained feature
 ├── .github/                           # CI/CD без изменений
 ├── public/                            # статика
 └── ... конфиги
+```
